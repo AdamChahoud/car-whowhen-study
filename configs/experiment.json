@@ -1,0 +1,36 @@
+{
+  "upstream_commit": "db90fa28b97164c35e7c524e4597b8cbdb3035af",
+  "models": {
+    "llama": {
+      "name": "Llama 3.2 3B Instruct",
+      "tag": "llama3.2:3b-instruct-q4_K_M",
+      "role": "baseline"
+    },
+    "gemma": {
+      "name": "Gemma 3 4B Instruct",
+      "tag": "gemma3:4b-it-q4_K_M",
+      "role": "extension"
+    }
+  },
+  "parameters": {
+    "k_max": 8,
+    "concurrency": 4,
+    "horizon": 5,
+    "surrogate_max_tokens": 250,
+    "per_instance_minutes": 30.0
+  },
+  "upstream_defaults": {
+    "chunk": 4,
+    "confidence": 0.95,
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 0,
+    "surrogate_temperature": 0.9,
+    "judge_temperature": 0.0,
+    "judge_max_tokens": 80,
+    "api_timeout_seconds": 60,
+    "api_max_retries": 1,
+    "ground_env_with_gt": true,
+    "early_stopping": true
+  },
+  "ollama_url": "http://127.0.0.1:11434"
+}

@@ -1,0 +1,32 @@
+{
+  "dataset": "Kevin355/Who_and_When",
+  "revision": "59b9fcba1aaed7bbf206b5f4d3c68b8face2f49c",
+  "subset": "Algorithm-Generated",
+  "trajectories": [
+    {
+      "id": "Algorithm-Generated/1",
+      "path": "Who&When/Algorithm-Generated/1.json",
+      "sha256": "9a3295bd60713bf8603ad91b2ef3e563cefca448195cf7a19a046fa0b6ba3408"
+    },
+    {
+      "id": "Algorithm-Generated/2",
+      "path": "Who&When/Algorithm-Generated/2.json",
+      "sha256": "42a02f83aeca6467e0217125f61942f2b9be05a49aaadde2af6b31966d8a6b91"
+    },
+    {
+      "id": "Algorithm-Generated/3",
+      "path": "Who&When/Algorithm-Generated/3.json",
+      "sha256": "d38b1283f55122b4fcaa4bed66ee383d1ff3bdb20a20a39825ab5f432fad21b1"
+    },
+    {
+      "id": "Algorithm-Generated/4",
+      "path": "Who&When/Algorithm-Generated/4.json",
+      "sha256": "9cab137dff33575bcb566132f86a47ccaa687b176823298e7f31ab1fbe4c8a8e"
+    },
+    {
+      "id": "Algorithm-Generated/5",
+      "path": "Who&When/Algorithm-Generated/5.json",
+      "sha256": "fb68b8b6ab7713be52a498f32ecbe3bbbabe19750ffd43a9647ce50f7b612340"
+    }
+  ]
+}

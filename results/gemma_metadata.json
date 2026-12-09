@@ -1,0 +1,23 @@
+{
+  "model": {
+    "name": "Gemma 3 4B Instruct",
+    "tag": "gemma3:4b-it-q4_K_M",
+    "role": "extension"
+  },
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "ollama_version": "0.40.19",
+  "ollama_url": "http://127.0.0.1:11434",
+  "upstream_commit": "db90fa28b97164c35e7c524e4597b8cbdb3035af",
+  "config_sha256": "9fbb934fabfe0ce85cd3c7617533aa055d6651c79b67557a5c7c77e21935cbec",
+  "manifest_sha256": "3689856cf3d3865ad557f584fde4cf4385147db9406b4745a766782b405fbbf2",
+  "lockfile_sha256": "a164ccf5487f904dc470fe8fa3572169fb689e25eb60fde27b87d8eecd82ce62",
+  "python_version": "3.12.3",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "parameters": {
+    "k_max": 8,
+    "concurrency": 4,
+    "horizon": 5,
+    "surrogate_max_tokens": 250,
+    "per_instance_minutes": 30.0
+  }
+}

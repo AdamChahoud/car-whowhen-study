@@ -261,6 +261,17 @@ The findings are descriptive and limited to the five selected
 trajectories. The study reproduces CAR's Who&When benchmark
 procedure rather than the complete original paper.
 
+## Report and Results
+
+The research report explains the original methodology, reproduction procedure and findings, interpretation and limitations.
+
+- [Research report](docs/report.pdf)
+- [Detailed experimental metrics](results/metrics.json)
+- [Attribution-rule comparison](results/rule_metrics.csv)
+- [Execution revision](results/STUDY_COMMIT.txt)
+- [Llama execution metadata](results/llama_metadata.json)
+- [Gemma execution metadata](results/gemma_metadata.json)
+
 ## References
 
 - [Causal Agent Replay — Original Paper](https://arxiv.org/abs/2606.08275v1)

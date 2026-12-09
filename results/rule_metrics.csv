@@ -1,0 +1,11 @@
+model,rule,n,n_predictions,coverage,agent_accuracy,exact_step_accuracy,step_pm1_accuracy,step_pm3_accuracy,selective_exact_accuracy,mae_on_predictions
+llama,ci_locus,5,0,0.0,0.0,0.0,0.0,0.0,,
+llama,argmax,5,5,1.0,0.2,0.2,0.4,0.8,0.2,2
+llama,latest_tol,5,5,1.0,0.4,0.2,0.4,0.6,0.2,2.6
+llama,cliff,5,5,1.0,0.2,0.2,0.4,0.8,0.2,2
+llama,hybrid,5,5,1.0,0.4,0.2,0.4,0.6,0.2,2.6
+gemma,ci_locus,5,1,0.2,0.0,0.0,0.0,0.2,0.0,2
+gemma,argmax,5,5,1.0,0.2,0.0,0.0,1.0,0.0,2.2
+gemma,latest_tol,5,5,1.0,0.2,0.0,0.0,0.4,0.0,3.6
+gemma,cliff,5,5,1.0,0.4,0.2,0.2,1.0,0.2,1.8
+gemma,hybrid,5,5,1.0,0.2,0.0,0.0,0.4,0.0,3.6

@@ -1,0 +1,510 @@
+{
+  "llama": {
+    "diagnostics": {
+      "completed": 5,
+      "factual_sanity_rate": 1,
+      "mean_label_rescue_rate": 0.05,
+      "labels_with_any_rescue": 1,
+      "zero_agent_rescue_trajectories": 2,
+      "total_rollouts": 304,
+      "total_runtime_seconds": 642.6,
+      "mean_runtime_seconds": 128.52
+    },
+    "rules": {
+      "ci_locus": {
+        "n": 5,
+        "n_predictions": 0,
+        "coverage": 0.0,
+        "agent_accuracy": 0.0,
+        "exact_step_accuracy": 0.0,
+        "step_pm1_accuracy": 0.0,
+        "step_pm3_accuracy": 0.0,
+        "selective_exact_accuracy": null,
+        "mae_on_predictions": null,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          }
+        ]
+      },
+      "argmax": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.2,
+        "exact_step_accuracy": 0.2,
+        "step_pm1_accuracy": 0.4,
+        "step_pm3_accuracy": 0.8,
+        "selective_exact_accuracy": 0.2,
+        "mae_on_predictions": 2,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 0,
+            "agent_correct": true,
+            "absolute_error": 0
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 4
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 3,
+            "agent_correct": false,
+            "absolute_error": 1
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 3
+          }
+        ]
+      },
+      "latest_tol": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.4,
+        "exact_step_accuracy": 0.2,
+        "step_pm1_accuracy": 0.4,
+        "step_pm3_accuracy": 0.6,
+        "selective_exact_accuracy": 0.2,
+        "mae_on_predictions": 2.6,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 5,
+            "agent_correct": false,
+            "absolute_error": 5
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 2,
+            "agent_correct": true,
+            "absolute_error": 0
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 3,
+            "agent_correct": false,
+            "absolute_error": 1
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 8,
+            "agent_correct": true,
+            "absolute_error": 5
+          }
+        ]
+      },
+      "cliff": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.2,
+        "exact_step_accuracy": 0.2,
+        "step_pm1_accuracy": 0.4,
+        "step_pm3_accuracy": 0.8,
+        "selective_exact_accuracy": 0.2,
+        "mae_on_predictions": 2,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 4,
+            "agent_correct": false,
+            "absolute_error": 4
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 2,
+            "agent_correct": true,
+            "absolute_error": 0
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 3,
+            "agent_correct": false,
+            "absolute_error": 1
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 3
+          }
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.4,
+        "exact_step_accuracy": 0.2,
+        "step_pm1_accuracy": 0.4,
+        "step_pm3_accuracy": 0.6,
+        "selective_exact_accuracy": 0.2,
+        "mae_on_predictions": 2.6,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 5,
+            "agent_correct": false,
+            "absolute_error": 5
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 2,
+            "agent_correct": true,
+            "absolute_error": 0
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 3,
+            "agent_correct": false,
+            "absolute_error": 1
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 8,
+            "agent_correct": true,
+            "absolute_error": 5
+          }
+        ]
+      }
+    }
+  },
+  "gemma": {
+    "diagnostics": {
+      "completed": 5,
+      "factual_sanity_rate": 1,
+      "mean_label_rescue_rate": 0.05,
+      "labels_with_any_rescue": 2,
+      "zero_agent_rescue_trajectories": 3,
+      "total_rollouts": 300,
+      "total_runtime_seconds": 654.1,
+      "mean_runtime_seconds": 130.82
+    },
+    "rules": {
+      "ci_locus": {
+        "n": 5,
+        "n_predictions": 1,
+        "coverage": 0.2,
+        "agent_accuracy": 0.0,
+        "exact_step_accuracy": 0.0,
+        "step_pm1_accuracy": 0.0,
+        "step_pm3_accuracy": 0.2,
+        "selective_exact_accuracy": 0.0,
+        "mae_on_predictions": 2,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": null,
+            "agent_correct": false,
+            "absolute_error": null
+          }
+        ]
+      },
+      "argmax": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.2,
+        "exact_step_accuracy": 0.0,
+        "step_pm1_accuracy": 0.0,
+        "step_pm3_accuracy": 1.0,
+        "selective_exact_accuracy": 0.0,
+        "mae_on_predictions": 2.2,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 0,
+            "agent_correct": true,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 3
+          }
+        ]
+      },
+      "latest_tol": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.2,
+        "exact_step_accuracy": 0.0,
+        "step_pm1_accuracy": 0.0,
+        "step_pm3_accuracy": 0.4,
+        "selective_exact_accuracy": 0.0,
+        "mae_on_predictions": 3.6,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 6,
+            "agent_correct": false,
+            "absolute_error": 4
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 7,
+            "agent_correct": false,
+            "absolute_error": 5
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 8,
+            "agent_correct": true,
+            "absolute_error": 5
+          }
+        ]
+      },
+      "cliff": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.4,
+        "exact_step_accuracy": 0.2,
+        "step_pm1_accuracy": 0.2,
+        "step_pm3_accuracy": 1.0,
+        "selective_exact_accuracy": 0.2,
+        "mae_on_predictions": 1.8,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 0,
+            "agent_correct": true,
+            "absolute_error": 0
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 0,
+            "agent_correct": true,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 0,
+            "agent_correct": false,
+            "absolute_error": 3
+          }
+        ]
+      },
+      "hybrid": {
+        "n": 5,
+        "n_predictions": 5,
+        "coverage": 1.0,
+        "agent_accuracy": 0.2,
+        "exact_step_accuracy": 0.0,
+        "step_pm1_accuracy": 0.0,
+        "step_pm3_accuracy": 0.4,
+        "selective_exact_accuracy": 0.0,
+        "mae_on_predictions": 3.6,
+        "predictions": [
+          {
+            "instance_id": "Algorithm-Generated/1",
+            "label_step": 0,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/2",
+            "label_step": 2,
+            "predicted_step": 6,
+            "agent_correct": false,
+            "absolute_error": 4
+          },
+          {
+            "instance_id": "Algorithm-Generated/3",
+            "label_step": 4,
+            "predicted_step": 2,
+            "agent_correct": false,
+            "absolute_error": 2
+          },
+          {
+            "instance_id": "Algorithm-Generated/4",
+            "label_step": 2,
+            "predicted_step": 7,
+            "agent_correct": false,
+            "absolute_error": 5
+          },
+          {
+            "instance_id": "Algorithm-Generated/5",
+            "label_step": 3,
+            "predicted_step": 8,
+            "agent_correct": true,
+            "absolute_error": 5
+          }
+        ]
+      }
+    }
+  }
+}
